@@ -1,0 +1,55 @@
+.root {
+    -fx-background-color: #f0f0f0;
+}
+
+#display {
+    -fx-font-size: 24px;
+    -fx-alignment: center-right;
+    -fx-background-color: #e0e0e0;
+    -fx-border-color: #ccc;
+    -fx-border-width: 1px;
+    -fx-padding: 10px;
+}
+
+.button {
+    -fx-font-size: 18px;
+    -fx-min-width: 60px;
+    -fx-min-height: 60px;
+    -fx-background-color: #d3d3d3;
+    -fx-border-color: #a0a0a0;
+    -fx-border-width: 1px;
+}
+
+.button:hover {
+    -fx-background-color: #c0c0c0;
+}
+
+.button:pressed {
+    -fx-background-color: #a0a0a0;
+}
+
+.operator-button {
+    -fx-background-color: #f0a30a;
+    -fx-text-fill: white;
+}
+
+.operator-button:hover {
+    -fx-background-color: #cc8a00;
+}
+
+.operator-button:pressed {
+    -fx-background-color: #b37a00;
+}
+
+.equals-button {
+    -fx-background-color: #2e8b57;
+    -fx-text-fill: white;
+}
+
+.equals-button:hover {
+    -fx-background-color: #227747;
+}
+
+.equals-button:pressed {
+    -fx-background-color: #1e663d;
+}
